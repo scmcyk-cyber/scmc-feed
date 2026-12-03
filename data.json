@@ -1,6 +1,230 @@
 {
- "updated": "2026-11-25T23:37:28+00:00",
+ "updated": "2026-12-03T00:43:13+00:00",
  "items": [
+  {
+   "source": "notice",
+   "title": "성남시의료원, 제4회 간호부 심폐소생술 경진대회 개최",
+   "url": "https://www.scmc.kr/information/VariousView/?seq=7661",
+   "date": "2026-12-03",
+   "press": "Now,성남시의료원",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "환자 다루는 성남시의료원 정보 보안 소홀 ‘논란’… 시 관리·감독 도마",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZYlBRREt1YUl6OXNtRm9wa2l6RGVpNU45NHJuYy1KckpjQjhOZHlhcWhFc09SMlFoZXFpRy1uZk5sUVVvMmJOXzJ6Y0RRc01LYWc?oc=5",
+   "date": "2026-12-02",
+   "press": "경인일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "이세미 의원 \"성남시의료원 민간위탁, 시비 부담 비교 근거 없이 밀어붙여선 안 돼\"",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5zZjFlbnJ2NlNNRlV3QWJtVFc4ek1rN3lnSFFBTWhaYjNzQ1lXTlp6X1VCd0s0TnYxWDM1ZTZmV3cxRDQ?oc=5",
+   "date": "2026-12-02",
+   "press": "뉴스팟",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시, 생애 말기환자 공공형 왕진시스템 구축",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oUV9Pb3FxeG9Ddmo4X1pfNWQzS0w1QmhsU0JXdTI0bHRhbnEyRFNPdFBzb19WMlp4TE13NkVZNUdJS0tSRnBZTmpMUjdyZkQ0WW5vdGl2d2VubU5MdXNHbNIBeEFVX3lxTE1kR21OcVBZV1pwQ085RG8xbFE0VUpiOGlvaXNiZ2lhSnJ3WWNNT2o1N0JfYzdEelJqS1QxbVlDZDNrUG5WM1A3M0J4ZTl3SWVWeXJhZ19hQi1nZ2Z3WEtQYkNCRDhSWm5YSUdRcDQ0SG45enRpVFJRcQ?oc=5",
+   "date": "2026-12-02",
+   "press": "뉴시스",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시, ‘내집 생애말기 케어’ 추진단 3차 회의 주재",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QeDZBNkZ0YUdvMUQ2Rkh2SkxSSUI0bGxEdFVfTnp2bUU4NVhjVE1qR0xfVnc3VVFpcXlXZ2thaWl0SmRTcHdfWWNmZzRyVmYwWS1DMlVsUTdvbkZtSVNsT3Rac1NhZktSblHSAWpBVV95cUxNUHg2QTZGdGFHbzFENkZIdkpMUklCNGxsRHRVX056dm1FODVYY1RNakdMX1Z3N1VRaXF5V2drYWlpdEpkU3B3X1ljZmc0clZmMFktQzJVbFE3b25GbUlTbE90WnNTYWZLUm5R?oc=5",
+   "date": "2026-12-02",
+   "press": "새한일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "신상진 성남시장, ‘내집 생애말기 케어’ 추진 점검",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KV213MTUyZG55ZloyWDBqcDVSQmc2VG9IN1ppUGI3UUFpV05sWkt3NXBKcVEtR3B3OVFGMmVzTnJNZXpPZjNLa29NZEdhQTVvSjZDMGdHOXJYMkVUeE9RaThqYTUxaWlBRGw1QUs1TXBjRGR30gF0QVVfeXFMTUpXbXcxNTJkbnlmWjJYMGpwNVJCZzZUb0g3WmlQYjdRQWlXTmxaS3c1cEpxUS1HcHc5UUYyZXNOck1lek9mM0trb01kR2FBNW9KNkMwZ0c5clgyRVR4T1FpOGphNTFpaUFEbDVBSzVNcGNEZHc?oc=5",
+   "date": "2026-12-02",
+   "press": "이뉴스투데이",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "신상진 성남시장, ‘내집 생애말기 케어’로 노년이 편안한 성남 만든다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HYl9xbnVNaVJFNWhmM3NUWnVKb1BRM2pOZTc4endKXzlva2sySmdBQUl1LXhsX0p2MWJXR21RZXUyVC1KRW1XOHQtUWZ1cTdMMXg1X1NyQUJUUXk1V0YyQW5OVlB2a2NkSlRmd0xn?oc=5",
+   "date": "2026-12-02",
+   "press": "투어코리아",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "김건우 성남시의원, 성남시의료원 대학병원 위탁과 정부 결단 촉구",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qMWZkLUo2SFRuOGRCUVpzOFhSam5GclJSUlV6YldKLVQ5ZnNBWWxyeDdIWWNmakpzdjVBbnI0azZCY1B3V0dEeDZvUWYyY3paMDVnX1FxMktyR3Uyc3U1d3BUdnM?oc=5",
+   "date": "2026-12-01",
+   "press": "매일일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의회 김건우의원, “성남시의료원, 대학병원 위탁 결단 촉구”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PVk16ZVNvY2NodkFtN2g4cXBQNXczY0xnMk9faFc4bVUyeXB1YVdDTkpvTEV6eDMzLURNRVR0YUEyVnU1aU9za3ZybnVxbmttalFUOUxjMzhDbFNSUlN6MlBEbERiODRiYWfSAWpBVV95cUxOT1ZNemVTb2NjaHZBbTdoOHFwUDV3M2NMZzJPX2hXOG1VMnlwdWFXQ05Kb0xFengzMy1ETUVUdGFBMlZ1NWlPc2t2cm51cW5rbWpRVDlMYzM4Q2xTUlJTejJQRGxEYjg0YmFn?oc=5",
+   "date": "2026-12-01",
+   "press": "새한일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의회 김건우 의원, \"성남시의료원, 현 체제로는 한계…대학병원 위탁 결단 촉구\"",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBleTQtSW1fc0xsTzdTTUZfcTMycENXaFpyZVdqZldZTTg3YU1FVXZkSC1yZmdUekZVYWdKWlNxU21jZXBsSEVJWlM3R1RIWjNmZmxpSTR4Si0ySWlQakgw?oc=5",
+   "date": "2026-12-01",
+   "press": "누리일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의료원 감염관리 도마…“경영진이 내성균 발생 통계도 몰라”",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sc0lvYTlWd21WRkw3R3Y4eWk0bU1uZFMwTFBQRXBDaUdfZkFvZ2g1UV8wY0dCQTIzb3JweUhCT3FWeWg5U2wwanY2OUZzcG1GYTlQRUM1XzB5WnYxT3RzRlU1eWY1eFBJWmJUd2JB?oc=5",
+   "date": "2026-12-01",
+   "press": "아시아투데이",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의료원 개인정보·내부규정 감사 지적에도 시 감독 공백… 이세미 의원, 점검 체계 마련 요구",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2J0YUFkTFFpM3NtR1RIZEV1VkhoN1E4Y1VCRVhGVGNKVG1lV29qNkh6UUw5SFAtdXNzTkppQmhhX0NDc3VxMXE5dWtlUm1iM0g1a01QVVlaaWZHM01vdmM5dE9IRTZ1RW15M2JyM0RRZnhUb2hnRUQxa2N6Q1E5Snk1RXNhem9VODBUM3lmamRXQQ?oc=5",
+   "date": "2026-12-01",
+   "press": "성남포커스",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시 이세미 의원, 성남시의료원 운영방식별 시비 부담 비교 근거 마련 촉구",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jQlB3T3laemxjV1FxR2pkT25oNVlfMWoycDNEWjExQ215TWxCMy11bHNkNWJHWXF6cFJSdXFrYlptZm1HY19LTzBfU2lfaFQ3M3locHd2NU1zdS0weXpQRl9Kb0h3QTFUZXdGczJwOW9NQdIBckFVX3lxTE5jQlB3T3laemxjV1FxR2pkT25oNVlfMWoycDNEWjExQ215TWxCMy11bHNkNWJHWXF6cFJSdXFrYlptZm1HY19LTzBfU2lfaFQ3M3locHd2NU1zdS0weXpQRl9Kb0h3QTFUZXdGczJwOW9NQQ?oc=5",
+   "date": "2026-12-01",
+   "press": "엔디엔뉴스",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "[의회 브리핑]김건우 성남시의원 “성남시의료원 직영 한계 뚜렷… 대학병원 위탁 결단해야”",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QN3dQZG9ndTVvRVJNZFNUQWFJai1aWkRHY2J3dUNQeUJyRzVvSElMdnVQbFpkM3B5ZWkyenZwVnpmWU81S1dRanU4SGdLRFBYbTZxV3VpUkN3Znd5MFpudQ?oc=5",
+   "date": "2026-12-01",
+   "press": "NSP통신",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의료원 개인정보·내부규정 감사 지적에도 시 감독 공백… 이세미 의원, 점검 체계 마련 요구",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DeXQ5MXRJb2lQV0NZdUdXZTk2SWczUEhzYXJlWGpibjR6QXprTGNES2NQMW1xWnF4VDU0eGRSbVNhNHBqV2FvcHlmZGhWR1hoUGhqSWVJZ19CaTZJcGc2YjNFYmhDNThqZF9hU9IBcEFVX3lxTE1qaEdMb1NTNnhXdTZsSFQyZnR2ZkpqM2FkQWkxM1lXUUFxaTJnanlqQUtZYng4NThhTThvdlFBbHNmZUFwNVBxOHd0S2sxVF9OVkV0OUVqQTV4cDJrY21Hbl9UcURhLW9JbjZZbkVFd0c?oc=5",
+   "date": "2026-12-01",
+   "press": "내외뉴스통신",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의료원 감염관리 행정 공백 도마… 위기 대응 역량·예산 반영 시급",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01X3Axc0VfUUlFVnhMb1pCT2VJeGY0ZTFxSkg4VDVrYlJTWG1xZlV5UGh4M0VlTUt1VjVvdUNjdmhrNTNVNW1uWFBlLUZEdndBMHB2UTQ1UDJyUGZGZE5HZkp2bC1DQ1QxTExn0gFrQVVfeXFMTTVfcDFzRV9RSUVWeExvWkJPZUl4ZjRlMXFKSDhUNWtiUlNYbXFmVXlQaHgzRWVNS3VWNW91Q2N2aGs1M1U1bW5YUGUtRkR2d0EwcHZRNDVQMnJQZkZkTkdmSnZsLUNDVDFMTGc?oc=5",
+   "date": "2026-12-01",
+   "press": "서울매일신문",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "김소희 성남시의원, 성남시의료원 감염·항생제 내성균·병상 파악 미흡 질타",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kamZPdHZjbnZfbE9hckNtUjc2cThwOU92eEU3NlpHU09tS2tDUXpoMTVIY0lZU1FTLTMzZjFSR3RvN0N3bS1oMm9aQlVlRVpnV1NOTVpOdWpQODVld004YWtxZHVvY1RSQ01lbktMdFg?oc=5",
+   "date": "2026-12-01",
+   "press": "인천일보",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "김건우 성남시의원, 의료원 대학병원 위탁 결정 촉구…5년간 의료손실 2386억원 지적",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4aVI3YmhMOUZMcGRwTF9LanJCZVRuZEFoX0h4eU5EdW4xN04tcG50OTlUbGl5LTR5YXgtNENuYVpvdmc0dmxIWHRpNEFoRDRkajVRR2cxNUFsUVd3Q05RTGNPcExlTTlHbVE?oc=5",
+   "date": "2026-12-01",
+   "press": "뉴스티앤티",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의회 김소희 의원, 성남시의료원 감염관리 점검…원내감염 지표 상시 보고 요구",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PeDZ2UmNPZkxKVmIyZGxJd1duaWJCWVpzQkF4VE1aT09fS19zcERCOU4wZlAtaUk1LS1yVkZfVFJXZ1F1OFNFMDlrR1d1TGExdVpoTVgxMEV6OGNxcEwxNHVGc3JZUUlLUmJpRFVjUQ?oc=5",
+   "date": "2026-12-01",
+   "press": "월드장애인사랑뉴스",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "김건우성남시의원, “성남시의료원,현체제로는 한계…대학병원 위탁 결단 촉구”",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42UkFEYW1rak9FNTFFejNkQ3VrYnowdm5qemE5UGM0OF9ZaFFIQ210b3JJT0VfZm5tTlNTX083SWhYQWd4M1BtMUQyWEZiYmNnOU9TdWNUR1J6N2IyUzItd0s2dEpWd1VNR1BQamR3?oc=5",
+   "date": "2026-12-01",
+   "press": "하나뉴스",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의료원 개인정보 관리 미흡 지적에도 시 감독 부실",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5bW0xbEFXQ1RDNkZ5TEZQdnNjMXhiSVI2SkxLZkZuMFdvMG9udXdDenJ3ZGpuWENQUlRZcU5fSDhHOFF2Z3g4QS05RVRRUFFhMy1QdjJhVmVrWGt4UFlaZVVpUjdfSUhzTXVRZjhmZXVRQQ?oc=5",
+   "date": "2026-12-01",
+   "press": "웹이코노미",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "김소희 성남시의원, 의료원 감염관리 부실 지적",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZkplRlE1d1FVUE0xWHhpb2pteTBNRWN3elZmUXc5Z2I4VndxUXFxWllHV3puRmtZTngyZzhNUFJWTnl0aFdidkFkNExnSXRpZnliOWE3TmJ0bWN5WDNtWEdRaDFjVlpfWGgwSjB3?oc=5",
+   "date": "2026-12-01",
+   "press": "전국매일신문",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시의회 김건우 의원, 성남시의료원 대학병원 위탁 촉구",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LX3YycmxyLWF0R0JHSUw0TmMtUG84a0M2cmhNOXZERVo3cFdYLU9HdFVlZFBwalVJaVVhLVFmWGU3bFZYTVQ0SlR3WEJqbnVDdC16TFZvb2xIZDVqZHplcG4yV1Nfb1QtcWZaaE1ZcGV5dw?oc=5",
+   "date": "2026-12-01",
+   "press": "웹이코노미",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시 이세미 의원, 성남시의료원 운영방식별 시비 부담 비교 근거 마련 촉구",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TbDRQc1FSSzFjRmFNcmJQb3BSMzhHSnZwUnRTQkJwQnNjUDF6VGhJU1lyWWloNXJKWkdzbnZvOEFhenVzb1BBNnRRVndWOHFMRGJTYUZnM1hxMzRHY3lhTDc3UUhRUkl1MFUwSy1XelZodw?oc=5",
+   "date": "2026-12-01",
+   "press": "웹이코노미",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "notice",
+   "title": "성남시의료원, 2026년 지역책임의료기관 원내대표협의체 2차 회의 개최",
+   "url": "https://www.scmc.kr/information/VariousView/?seq=7642",
+   "date": "2026-11-30",
+   "press": "Now,성남시의료원",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "source": "notice",
+   "title": "성남시의료원, 2026년 제1회 간호부 학술대회 개최",
+   "url": "https://www.scmc.kr/information/VariousView/?seq=7641",
+   "date": "2026-11-30",
+   "press": "Now,성남시의료원",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "source": "news",
+   "title": "“신상진 성남시장은 자기모순적 위탁정치 멈춰라”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95MDMxbXpmTWRyelNOc040QUdTZHVEcmhISWhpdU1iYjdVMlFVb29helVYVU5lVjNsc2k1a0Z3eW85dGNwTmpRNklReU1idU1pcktTeS1xWkRCY1Y3WGktV3lGYURGRzQ4OE5VaA?oc=5",
+   "date": "2026-11-26",
+   "press": "건치신문",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시, 장례식장 다회용기 도입…전국 지자체로 확산",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OX0V2WHd3VjZfY1BUaW16RjZ4dmdzNFFYSURHV2tsSnJMbExzUE9VVmlQM1BrYWVGTThFemNnaTN2SmdqSEJVRnF2Z0xxQlNhQWVwUjV1a3ZDcHpwWm1IaUs2MmNmTVVsNlE?oc=5",
+   "date": "2026-11-26",
+   "press": "상조장례뉴스",
+   "first_seen": "2026-12-03"
+  },
   {
    "source": "news",
    "title": "성남·부산·목포시의료원 의약품 입찰 '최후의 승자는?'",
@@ -16,6 +240,30 @@
    "date": "2026-11-24",
    "press": "Now,성남시의료원",
    "first_seen": "2026-11-24"
+  },
+  {
+   "source": "news",
+   "title": "성남시, 보건복지부에 성남시의료원 대학병원 위탁운영 승인 재촉구",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SQXdfYXBmclZ1cGw2aV9BMncwZnZ0M3lCRzN5SDQzODFkTFpIVHo2WjNtb0lyY3I2alZ0WjMtbWVlc1NMQloxbFZDRmtzdzZGQ0NQdEZwS00xN3l6cVloRzgzSGRDdjQ?oc=5",
+   "date": "2026-11-23",
+   "press": "뉴스피크",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시, 시의료원 대학병원 위탁 운영 승인 재촉구",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aXNQLW9EUzRrY3NDVHltb2ozZmZaSXgwc3c5d3luR2NGeXlIaldrT1M4bGtHMW5DWjhnMGV4ZEgzUUFyelNSUTdsOS1CSjFCdV9RczRFQldyNDJ0NG5HNTM2NXhmQQ?oc=5",
+   "date": "2026-11-23",
+   "press": "https://www.kgdm.kr/",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "news",
+   "title": "성남시, 의료원 대학병원 위탁운영 승인 재촉구",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYUg4cWpuSENFVzVqblVYMjUyODF1a3E0RWFsa0l5dGtTNlRFVklYWjFieTE2Vm42WUNYbzMwczhnR2JYWGF6Q213Q3BNMlBTcG9yOUJhaHhKczkxdERUYWdUazBhR3c3Q3BDWTItdTI1QzZrZkpfTFdVclNDWW8xM0RmV0k0ejk1VmFyZi1vTzE4WF9KMHc?oc=5",
+   "date": "2026-11-23",
+   "press": "사건의내막",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "news",
